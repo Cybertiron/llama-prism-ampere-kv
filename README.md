@@ -2,6 +2,8 @@
 
 [![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=cybertiron&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/cybertiron)
 
+*Nobody has bought me a coffee yet. Be the first to change that!* ☕
+
 **A [PrismML/llama.cpp](https://github.com/PrismML-Eng/llama.cpp) fork that unlocks five extra low-bit KV-cache types on NVIDIA Ampere (RTX 30-series)** — fit a much larger context on a single 24 GB card, at essentially full prefill speed.
 
 This is the Bonsai / PrismML `prism` line. Upstream flash-attention only ships fast matched KV kernels for `f16`/`q8_0`/`q4_0`; this fork adds **`q4_1`, `q5_0`, `q5_1`, `q3_K` and `q2_K`** as selectable `--cache-type-k` / `--cache-type-v` options.
